@@ -13,8 +13,7 @@
 
 ```yaml
   - Serious Game on the topic of Political Streamers
-  - Warhammer : Age of Sigmar combat phase simulator
-  - Neural Network introduction
+  - Three.js introduction
 ```
 
 * Did concerts around the city with my band [iota!](https://www.instagram.com/iota.band/)
@@ -36,12 +35,6 @@ Centered around OOP and implemented several design patterns such as Strategy, Ob
 Utilised C# .NET. It is a managing tool for a University project, helping the user visualize missions on specific planets. It gives the user the opportunity to add new missions and new events to the database. It also displays statistics about different missions.
 
 Database-centered. Most of the stuff involved revolves around SQL requests and local DataSets.
-
-### [Warhammer Dice Roll Simulator](link)
-
-Utilised Java and Swing to simulate creation of an army in the Warhammer : Age of Sigmar wargame. It helps calculate the damages of an unit and can also simulate the whole combat phase.
-
-Centered around MVC and Graphical User Interface. It's my very own project.
 
 # Français
 
