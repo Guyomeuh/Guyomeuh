@@ -51,8 +51,7 @@ Database-centered. Most of the stuff involved revolves around SQL requests and l
 
 ```yaml
   - Jeu sérieux sur le thème des Streamers Politiques
-  - Simulateur de phase de combat pour Warhammer : Age of Sigmar
-  - Introduction aux réseaux de neurones.
+  - Introduction à Three.js
 ```
 
 * Je fais des concerts dans la ville avec mon groupe [iota!](https://www.instagram.com/iota.band/)
